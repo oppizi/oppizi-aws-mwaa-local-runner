@@ -138,7 +138,7 @@ apache-airflow-providers-github==2.6.1
 apache-airflow-providers-google==10.19.0
 apache-airflow-providers-grpc==3.5.1
 apache-airflow-providers-hashicorp==3.7.1
-apache-airflow-providers-http==4.11.1
+apache-airflow-providers-http==6.0.0
 apache-airflow-providers-imap==3.6.1
 apache-airflow-providers-influxdb==2.5.1
 apache-airflow-providers-jdbc==4.3.1
